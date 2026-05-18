@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest tests/unit -q)",
+      "Bash(python -m pytest tests/unit)",
+      "Bash(./.venv/Scripts/python.exe -c \"import sys; sys.path.insert\\(0, 'src'\\); from fess.presentation.colors import Colors, Fonts, Brand; from fess.presentation.app import FESSApp, PinDialog; from fess.presentation.views.dashboard_view import DashboardView; from fess.presentation.views.gallery_view import GalleryView; from fess.presentation.views.settings_view import SettingsView; from fess.presentation.widgets.status_badge import StatusBadge, StatCard; from fess.presentation.widgets.control_bar import ControlBar; print\\('ALL PRESENTATION IMPORTS OK'\\); print\\('Brand.WORDMARK =', Brand.WORDMARK\\); print\\('Brand.TAGLINE =', Brand.TAGLINE\\); print\\('Colors.CANVAS =', Colors.CANVAS\\); print\\('Colors.PRIMARY =', Colors.PRIMARY\\); print\\('Colors.DEEP_GREEN =', Colors.DEEP_GREEN\\); print\\('Colors.CORAL =', Colors.CORAL\\)\")",
+      "Bash(./.venv/Scripts/python.exe check_modules.py)"
+    ]
+  }
+}

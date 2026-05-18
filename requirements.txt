@@ -1,0 +1,19 @@
+# Falcon Eye Security System — runtime dependencies.
+# pyproject.toml is the source of truth; this file is kept for `pip install -r`.
+
+ultralytics
+opencv-python
+python-telegram-bot
+python-dotenv
+customtkinter
+Pillow
+numpy
+
+# Optional — face recognition. Comment out if dlib install fails;
+# the system falls back to a null recognizer with a visible warning.
+cmake
+dlib
+face_recognition
+
+# Optional — pytest is needed only for tests.
+# pytest>=8

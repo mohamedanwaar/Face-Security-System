@@ -1,0 +1,17 @@
+2026-05-18 15:39:21 [INFO] root — Logging initialized: D:\Ai\Mina\Falcon-Eye-Security-System-main\logs\fess.log (level=INFO)
+2026-05-18 15:39:21 [WARNING] fess.container — TELEGRAM_TOKEN is missing or invalid in .env. Telegram notifications will be disabled.
+2026-05-18 15:39:21 [WARNING] fess.container — CHAT_ID is missing or invalid in .env. Alerts cannot be sent.
+2026-05-18 15:39:21 [WARNING] fess.container — ALLOWED_TELEGRAM_IDS is empty. Bot might be insecure.
+D:\Ai\Mina\Falcon-Eye-Security-System-main\.venv\Lib\site-packages\face_recognition_models\__init__.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+2026-05-18 15:39:23 [INFO] fess.infrastructure.face.dlib_recognizer — face_recognition library loaded successfully.
+2026-05-18 15:39:23 [INFO] fess.infrastructure.face.known_faces_repo — Loading known faces from D:\Ai\Mina\Falcon-Eye-Security-System-main\known_faces
+2026-05-18 15:39:24 [INFO] fess.infrastructure.face.known_faces_repo — Loaded face: atta.jpg
+2026-05-18 15:39:25 [INFO] fess.infrastructure.face.known_faces_repo — Loaded face: eldaba
+2026-05-18 15:39:27 [INFO] fess.infrastructure.face.known_faces_repo — Loaded face: omar
+2026-05-18 15:39:27 [INFO] fess.infrastructure.face.known_faces_repo — Total known faces loaded: 3
+2026-05-18 15:39:27 [INFO] fess.infrastructure.detection.model_loader — Using local model weights at D:\Ai\Mina\Falcon-Eye-Security-System-main\yolov8n-pose.pt
+2026-05-18 15:39:27 [INFO] fess.infrastructure.detection.yolov8_detector — Loading YOLO model: D:\Ai\Mina\Falcon-Eye-Security-System-main\yolov8n-pose.pt
+2026-05-18 15:39:34 [INFO] fess.container — Connecting to camera: 0
+2026-05-18 15:39:39 [ERROR] fess.infrastructure.notification.telegram_notifier — Invalid Telegram Token. Bot disabled.
+2026-05-18 15:39:41 [INFO] fess.presentation.app — Professional FESS Dashboard Ready

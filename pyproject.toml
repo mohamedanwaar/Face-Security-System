@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fess"
+version = "2.0.0"
+description = "Falcon Eye Security System — real-time AI surveillance dashboard"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "FESS Team" }]
+
+# Runtime dependencies. Optional ones live under [project.optional-dependencies].
+dependencies = [
+    "ultralytics",
+    "opencv-python",
+    "python-telegram-bot",
+    "python-dotenv",
+    "customtkinter",
+    "Pillow",
+    "numpy",
+]
+
+[project.optional-dependencies]
+# Face recognition (requires C++ build tools on Windows). Optional so the
+# app gracefully falls back to NullFaceRecognizer when these are missing.
+face = ["dlib", "face_recognition"]
+
+# Test-only dependencies.
+test = ["pytest>=8"]
+
+# Backwards-compatible setting-style env loading.
+config = ["pydantic-settings>=2"]
+
+[project.scripts]
+fess = "fess.__main__:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["fess*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: requires model weights / network / a real camera (skip in CI)",
+    "slow: takes more than a couple of seconds",
+]
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
